@@ -1,0 +1,22 @@
+{
+  "app": {
+    "name": "KaufBau",
+    "tagline": "Buy, rent, list — direct, without a broker in the loop."
+  },
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "signin": "Sign in",
+    "signup": "Sign up"
+  },
+  "home": {
+    "heroTitle": "Real-estate CRM for sellers, landlords, buyers and renters.",
+    "heroSubtitle": "One account. Multiple roles. Real tools for the German market.",
+    "ctaPrimary": "Get started",
+    "ctaSecondary": "Learn more",
+    "healthCheckTitle": "System status",
+    "healthCheckOk": "API up · Mongo connected",
+    "healthCheckLoading": "Loading status…",
+    "healthCheckError": "API unreachable"
+  }
+}

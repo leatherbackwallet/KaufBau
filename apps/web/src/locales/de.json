@@ -1,0 +1,22 @@
+{
+  "app": {
+    "name": "KaufBau",
+    "tagline": "Direkt kaufen, mieten, vermarkten — ohne Makler im Tagesgeschäft."
+  },
+  "nav": {
+    "home": "Start",
+    "search": "Suchen",
+    "signin": "Anmelden",
+    "signup": "Registrieren"
+  },
+  "home": {
+    "heroTitle": "Immobilien-CRM für Verkäufer, Vermieter, Käufer und Mieter.",
+    "heroSubtitle": "Eine Plattform. Mehrere Rollen. Echte Werkzeuge für den deutschen Markt.",
+    "ctaPrimary": "Jetzt starten",
+    "ctaSecondary": "Mehr erfahren",
+    "healthCheckTitle": "Systemstatus",
+    "healthCheckOk": "API antwortet · Mongo verbunden",
+    "healthCheckLoading": "Status wird geladen …",
+    "healthCheckError": "API nicht erreichbar"
+  }
+}

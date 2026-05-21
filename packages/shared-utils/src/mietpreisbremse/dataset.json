@@ -1,0 +1,16 @@
+{
+  "sourceVersion": "2026-01",
+  "entries": [
+    { "postalCodePrefix": "10", "city": "Berlin", "referenceRentEurM2": 7.21 },
+    { "postalCodePrefix": "11", "city": "Berlin", "referenceRentEurM2": 7.21 },
+    { "postalCodePrefix": "12", "city": "Berlin", "referenceRentEurM2": 7.21 },
+    { "postalCodePrefix": "13", "city": "Berlin", "referenceRentEurM2": 7.21 },
+    { "postalCodePrefix": "14", "city": "Berlin", "referenceRentEurM2": 7.21 },
+    { "postalCodePrefix": "80", "city": "München", "referenceRentEurM2": 14.58 },
+    { "postalCodePrefix": "81", "city": "München", "referenceRentEurM2": 14.58 },
+    { "postalCodePrefix": "20", "city": "Hamburg", "referenceRentEurM2": 10.45 },
+    { "postalCodePrefix": "22", "city": "Hamburg", "referenceRentEurM2": 10.45 },
+    { "postalCodePrefix": "60", "city": "Frankfurt am Main", "referenceRentEurM2": 11.62 },
+    { "postalCodePrefix": "70", "city": "Stuttgart", "referenceRentEurM2": 10.27 }
+  ]
+}
