@@ -1,22 +1,71 @@
 {
-  "app": {
-    "name": "KaufBau",
-    "tagline": "Direkt kaufen, mieten, vermarkten — ohne Makler im Tagesgeschäft."
+  "lang": "Deutsch",
+  "home": {
+    "title": "Willkommen bei KaufBau",
+    "subtitle": "Die direkte Immobilienplattform für Deutschland.",
+    "apiStatus": "API-Status",
+    "apiOnline": "Online",
+    "apiOffline": "Offline"
+  },
+  "auth": {
+    "fields": {
+      "email": "E-Mail-Adresse",
+      "password": "Passwort",
+      "newPassword": "Neues Passwort",
+      "confirmPassword": "Passwort bestätigen"
+    },
+    "error": {
+      "generic": "Ein Fehler ist aufgetreten. Bitte erneut versuchen."
+    },
+    "login": {
+      "title": "Anmelden",
+      "submit": "Anmelden",
+      "loading": "Wird geladen…",
+      "forgotPassword": "Passwort vergessen?",
+      "noAccount": "Noch kein Konto?",
+      "signupLink": "Registrieren"
+    },
+    "signup": {
+      "title": "Konto erstellen",
+      "next": "Weiter",
+      "back": "Zurück",
+      "create": "Konto erstellen",
+      "haveAccount": "Bereits ein Konto?",
+      "selectRoles": "Wie möchtest du KaufBau nutzen? (Mehrfachauswahl möglich)",
+      "checkEmail": "E-Mail bestätigen",
+      "checkEmailDesc": "Wir haben dir einen Bestätigungslink zugesandt. Bitte prüfe dein Postfach."
+    },
+    "verify": {
+      "loading": "Wird bestätigt…",
+      "success": "E-Mail erfolgreich bestätigt!",
+      "error": "Ungültiger oder abgelaufener Link."
+    },
+    "forgotPwd": {
+      "title": "Passwort vergessen",
+      "desc": "Gib deine E-Mail-Adresse ein. Du erhältst einen Link zum Zurücksetzen.",
+      "submit": "Link senden",
+      "sentTitle": "E-Mail gesendet",
+      "sentDesc": "Falls ein Konto mit dieser E-Mail-Adresse existiert, wurde ein Link gesendet."
+    },
+    "resetPwd": {
+      "title": "Neues Passwort setzen",
+      "submit": "Passwort ändern",
+      "doneTitle": "Passwort geändert!"
+    }
+  },
+  "shell": {
+    "logout": "Abmelden",
+    "switchRole": "Zu {{role}} wechseln"
   },
   "nav": {
-    "home": "Start",
-    "search": "Suchen",
-    "signin": "Anmelden",
-    "signup": "Registrieren"
-  },
-  "home": {
-    "heroTitle": "Immobilien-CRM für Verkäufer, Vermieter, Käufer und Mieter.",
-    "heroSubtitle": "Eine Plattform. Mehrere Rollen. Echte Werkzeuge für den deutschen Markt.",
-    "ctaPrimary": "Jetzt starten",
-    "ctaSecondary": "Mehr erfahren",
-    "healthCheckTitle": "Systemstatus",
-    "healthCheckOk": "API antwortet · Mongo verbunden",
-    "healthCheckLoading": "Status wird geladen …",
-    "healthCheckError": "API nicht erreichbar"
+    "searches": "Suchen",
+    "favorites": "Favoriten",
+    "inbox": "Posteingang",
+    "offers": "Angebote",
+    "listings": "Inserate",
+    "inquiries": "Anfragen",
+    "deals": "Deals",
+    "applications": "Bewerbungen",
+    "applicants": "Bewerber"
   }
 }

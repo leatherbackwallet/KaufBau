@@ -9,11 +9,20 @@ export type ApiClientError = {
   details?: unknown;
 };
 
+/** Reads the XSRF-TOKEN cookie set by the server at login. */
+function getCsrfToken(): string {
+  const match = document.cookie.match(/(?:^|; )XSRF-TOKEN=([^;]*)/);
+  return match ? decodeURIComponent(match[1] ?? "") : "";
+}
+
 export async function apiRequest<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const isWrite = ["POST", "PUT", "PATCH", "DELETE"].includes((init.method ?? "GET").toUpperCase());
+
   const res = await fetch(`${BASE}${path}`, {
     credentials: "include",
     headers: {
       "Content-Type": "application/json",
+      ...(isWrite ? { "X-CSRF-Token": getCsrfToken() } : {}),
       ...(init.headers ?? {}),
     },
     ...init,

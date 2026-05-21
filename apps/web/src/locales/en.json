@@ -1,22 +1,71 @@
 {
-  "app": {
-    "name": "KaufBau",
-    "tagline": "Buy, rent, list — direct, without a broker in the loop."
+  "lang": "English",
+  "home": {
+    "title": "Welcome to KaufBau",
+    "subtitle": "The direct real-estate platform for Germany.",
+    "apiStatus": "API Status",
+    "apiOnline": "Online",
+    "apiOffline": "Offline"
+  },
+  "auth": {
+    "fields": {
+      "email": "Email address",
+      "password": "Password",
+      "newPassword": "New password",
+      "confirmPassword": "Confirm password"
+    },
+    "error": {
+      "generic": "Something went wrong. Please try again."
+    },
+    "login": {
+      "title": "Sign in",
+      "submit": "Sign in",
+      "loading": "Signing in…",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "No account yet?",
+      "signupLink": "Sign up"
+    },
+    "signup": {
+      "title": "Create account",
+      "next": "Next",
+      "back": "Back",
+      "create": "Create account",
+      "haveAccount": "Already have an account?",
+      "selectRoles": "How do you want to use KaufBau? (multiple allowed)",
+      "checkEmail": "Check your email",
+      "checkEmailDesc": "We sent you a verification link. Please check your inbox."
+    },
+    "verify": {
+      "loading": "Verifying…",
+      "success": "Email verified successfully!",
+      "error": "Invalid or expired verification link."
+    },
+    "forgotPwd": {
+      "title": "Forgot password",
+      "desc": "Enter your email address and we'll send you a reset link.",
+      "submit": "Send link",
+      "sentTitle": "Email sent",
+      "sentDesc": "If an account with that email exists, a reset link has been sent."
+    },
+    "resetPwd": {
+      "title": "Set new password",
+      "submit": "Change password",
+      "doneTitle": "Password changed!"
+    }
+  },
+  "shell": {
+    "logout": "Sign out",
+    "switchRole": "Switch to {{role}}"
   },
   "nav": {
-    "home": "Home",
-    "search": "Search",
-    "signin": "Sign in",
-    "signup": "Sign up"
-  },
-  "home": {
-    "heroTitle": "Real-estate CRM for sellers, landlords, buyers and renters.",
-    "heroSubtitle": "One account. Multiple roles. Real tools for the German market.",
-    "ctaPrimary": "Get started",
-    "ctaSecondary": "Learn more",
-    "healthCheckTitle": "System status",
-    "healthCheckOk": "API up · Mongo connected",
-    "healthCheckLoading": "Loading status…",
-    "healthCheckError": "API unreachable"
+    "searches": "Searches",
+    "favorites": "Favorites",
+    "inbox": "Inbox",
+    "offers": "Offers",
+    "listings": "Listings",
+    "inquiries": "Inquiries",
+    "deals": "Deals",
+    "applications": "Applications",
+    "applicants": "Applicants"
   }
 }

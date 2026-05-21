@@ -5,6 +5,7 @@ import { Server as SocketIOServer } from "socket.io";
 import { loadEnv } from "@/config/env";
 import { connectMongo } from "@/lib/mongo";
 import { createLogger } from "@/lib/logger";
+import { createMailProvider } from "@/lib/mail/smtp.provider";
 import { createApp } from "@/app";
 import { registerSocketHandlers } from "@/sockets";
 
@@ -14,7 +15,8 @@ async function main(): Promise<void> {
 
   await connectMongo(env, logger);
 
-  const app = createApp({ env, logger });
+  const mail = createMailProvider(env, logger);
+  const app = createApp({ env, logger, mail });
   const httpServer = createServer(app);
 
   const io = new SocketIOServer(httpServer, {
